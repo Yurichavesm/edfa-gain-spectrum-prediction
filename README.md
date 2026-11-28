@@ -1,3 +1,13 @@
+## Comparação retrospectiva com a SJTU
+
+A avaliação local do checkpoint público SJTU no **mesmo TestGround online** que a MLP final produziu MAE de **0,091094 dB** (SJTU, calculado neste estudo) e **0,124232 dB** (MLP), com indicador de proximidade relativa de **73,33%**. **O MAE de 0,091094 dB não foi publicado pelos autores da SJTU; tampouco é pontuação oficial da OFC.**
+
+- [Notebook de inferência SJTU, sem o modelo E7](notebooks/10_comparacao_sjtu.ipynb)
+- [Notebook de auditoria dos dois MAEs](notebooks/11_auditoria_final_mlp_vs_sjtu.ipynb)
+- [Protocolo, fontes, instruções de reprodução e limitações](docs/COMPARACAO_SJTU_TESTGROUND.md)
+
+**Estado da reprodução:** o notebook original de inferência e a auditoria foram executados anteriormente pelo autor no Databricks; os notebooks agora publicados são versões sem outputs embutidos e não constituem uma nova execução independente. Consulte o protocolo para os arquivos esperados e os cuidados com a ordem das observações.
+
 ## Notebooks: código e execução auditada
 
 - **[Notebook essencial (fonte atualizada, sem outputs)](notebooks/01_pipeline_mlp_essencial.ipynb):** versão de reprodução com a Figura 2 corrigida para mostrar o checkpoint e o Challenge convergindo no ajuste fino.
